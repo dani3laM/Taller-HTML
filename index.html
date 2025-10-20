@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <title>Presentación Personal</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- AOS Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+    body {
+      background: linear-gradient(120deg, #232526, #22223b 80%);
+      min-height: 100vh;
+    }
+    .bg-primary {
+      background: linear-gradient(90deg, #283e51 20%, #3b143b 100%);
+      box-shadow: 0 8px 32px rgba(40,62,81,0.09);
+    }
+    .display-4 {
+      animation: text-glow 2s ease-in-out infinite alternate;
+    }
+    @keyframes text-glow {
+      from { text-shadow: 0 0 12px #df1b50, 0 0 48px #fff1; }
+      to   { text-shadow: 0 0 24px #df1b50, 0 0 4px #fff8; }
+    }
+    .card {
+      transition: transform 0.3s cubic-bezier(.16,.75,.63,1.25), box-shadow 0.3s;
+      box-shadow: 0 2px 12px #0002, 0 0px 0px #ce68fc99;
+    }
+    .card:hover {
+      transform: translateY(-10px) scale(1.025);
+      box-shadow: 0 8px 32px #ce68fc66, 0 2px 16px #0003;
+      border: 1px solid #df1b78;
+    }
+    .card-title {
+      position: relative;
+    }
+    .card-title:after {
+      content: '';
+      display: block;
+      width: 60px;
+      height: 4px;
+      margin: 7px auto 0;
+      border-radius: 3px;
+      background: linear-gradient(90deg,#df1b50,#3b143b 85%);
+      opacity: 0.7;
+      transition: opacity 0.2s;
+    }
+    .card:hover .card-title:after { opacity: 1; }
+    img.rounded-circle {
+      box-shadow: 0 0 0 6px #a918b080, 0 0 18px #222b;
+      transition: box-shadow 0.5s, transform 0.3s;
+    }
+    img.rounded-circle:hover {
+      box-shadow: 0 0 0 9px #df1b50, 0 0 28px #a918b099;
+      transform: scale(1.07) rotate(-3deg);
+    }
+    h2, .mb-3.text-center {
+      position: relative;
+      z-index: 1;
+    }
+    h2:before, .mb-3.text-center:before {
+      content: '';
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 135%; height: 60%;
+      background: radial-gradient(ellipse at center, #ff7cca30 0%, transparent 100%);
+      z-index: -1;
+      transform: translate(-50%, -50%);
+      filter: blur(4px);
+      opacity: 0.9;
+      pointer-events: none;
+    }
+    </style>
+</head>
+<body>
+    <div class="container my-5">
+        <div class="bg-primary text-white text-center py-4 rounded" data-aos="fade-down">
+            <h1 class="display-4 mb-2">Daniela Martínez Rincón</h1>
+            <p class="lead">Estudiante de Ingeniería de Sistemas e Ingeniería Electronica | Apasionada por la tecnología, la animacion y el conocimiento</p>
+        </div>
+        <div class="row my-5 align-items-center" data-aos="fade-right">
+            <div class="col-md-4 text-center mb-4 mb-md-0">
+                <img src="https://media.licdn.com/dms/image/v2/D4E03AQFnMAy8QrRMDA/profile-displayphoto-shrink_200_200/B4EZTWaI4wHgAY-/0/1738763964468?e=1762992000&v=beta&t=xDI8AB6ve70z68e6lI7PFjRKdfADfMIpfwufDHuMjr4"
+                    class="rounded-circle img-fluid border border-primary"
+                    alt="Foto de perfil" width="180" height="180">
+            </div>
+            <div class="col-md-8" data-aos="fade-left">
+                <h2>Sobre mí</h2>
+                <p>
+                    Soy estudiante de Ingeniería de Sistemas y computacion, asi como de Ingeniería Electronica en la Universidad de los Andes, Bogotá. Me apasiona la robotica, la programación de hardware y la resolución de problemas complejos.
+                    Busco oportunidades para combinar mis habilidades técnicas con mi interés por la innovación y el trabajo en equipo.
+                </p>
+            </div>
+        </div>
+        <div class="row my-4" data-aos="zoom-in">
+            <div class="col-12 bg-primary text-white rounded p-4">
+                <h2 class="mb-3">Intereses Profesionales</h2>
+            </div>
+            <div class="col-md-4 mb-3" data-aos="fade-up">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Robotica e IA</h5>
+                        <p class="card-text">ROS2, Sistemas de Control, Machine Learning</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Programación de Hardware</h5>
+                        <p class="card-text">Arduino, ESP32, RISC-V, Control de motores y sensores.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Algoritmos y Redes</h5>
+                        <p class="card-text">Diseño de algoritmos, análisis de redes, seguridad informática.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row my-4" data-aos="zoom-in">
+            <div class="col-12 bg-primary text-white">
+                <h2 class="mb-3">Intereses Personales</h2>
+            </div>
+            <div class="col-md-3 mb-3" data-aos="flip-left">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Gaming</h5>
+                        <p class="card-text">Juegos Competitivos recreativos, juegos de cartas y mesa.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3" data-aos="flip-up">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Música</h5>
+                        <p class="card-text">Rock clásico de los 80 y 90, kpop, funk y tocar guitarra (nivel amateur).</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3" data-aos="flip-right">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Tecnología</h5>
+                        <p class="card-text">Gadgets y accesorios tecnológicos.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-3 mb-3" data-aos="fade-up">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Animacion y Arte Digital</h5>
+                        <p class="card-text">Amante de los avances en tecnología para la animacion 2D y 3D, asi como la evolucion de las historias contadas a travez de estas y su impacto cultural</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row my-3" data-aos="zoom-in-up">
+            <div class="col-12 bg-primary text-white">
+                <h2 class="mb-3">Experiencia y proyectos</h2>
+            </div>
+            <div class="col-md-6 mb-2" data-aos="fade-right">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">Robocol - 2023/Ongoing</h5>
+                        <p class="card-text">Lider del sistema de recoleccion y analisis de muestras para el proyecto de robotica de exploracion espacial M.A.R.I.A</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 mb-2" data-aos="fade-left">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title">SinfonIA - 2024/Ongoing</h5>
+                        <p class="card-text">Miembro del equipo de desarrollo de software de control de movimiento para robots Pepper</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="my-4 bg-primary rounded text-white p-4" data-aos="fade-up">
+            <h3 class="mb-3 text-center">Contacto</h3>
+            <p class="mb-1 text-center"><strong>Email:</strong> <a href="mailto:danirincon0910@gmail.com" class="text-primary">danirincon0910@gmail.com</a></p>
+            <p class="mb-0 text-center"><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/tu-perfil" class="text-primary">https://www.linkedin.com/in/daniela-martinez-rincon-615233217/</a></p>
+        </div>
+    </div>
+    <!-- Bootstrap JS (opcional, para componentes interactivos) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- AOS Animate On Scroll -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({duration: 900, once: true});
+    </script>
+</body>
+</html>

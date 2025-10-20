@@ -1,0 +1,17 @@
+
+
+body {
+    background-color: lightyellow;
+}
+h1 {
+    color: darkorange;
+    text-align: center;
+    font-family: 'comic sans ms', cursive, sans-serif;
+}
+.menu {
+    font-size: 20px;
+    margin: 20px;
+    padding: 10px;
+    background-color: lightblue;
+    border-radius: 8px;
+}
